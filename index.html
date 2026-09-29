@@ -1,305 +1,231 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sohan Jambhule - Full Stack Developer portfolio.">
-  <title>Sohan Jambhule | Full Stack Developer</title>
-  <link rel="shortcut icon" href="./assets/images/profile.png" type="image/png">
-  <link rel="stylesheet" href="./assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sohan Jambhule — Backend Engineer</title>
+<meta name="description" content="Sohan Jambhule — backend engineer building API gateways and infrastructure for fintech.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="site-noise" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Sohan Jambhule home">SJ</a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Timeline</a>
-      <a href="#contact">Contact</a>
+<div id="bg-fill" aria-hidden="true"></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#home">sohan<span class="accent">@</span>dev</a>
+    <nav class="nav-links">
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
     </nav>
-    <a class="header-action" href="mailto:sohanjambhule25@gmail.com">Let&apos;s talk</a>
-  </header>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+    </button>
+  </div>
+</header>
 
-  <main>
-    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
-      <div class="hero-content reveal">
-        <p class="eyebrow">Full Stack Developer</p>
-        <h1 id="hero-title">Sohan Jambhule builds fast, scalable web products with calm precision.</h1>
-        <p class="hero-copy">
-          I design and engineer responsive interfaces, reliable APIs, and cloud-ready systems that turn messy product
-          ideas into usable software.
+<main id="main">
+
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <p class="mono muted">$ whoami</p>
+      <h1 class="hero-name">Sohan Jambhule<span class="cursor" aria-hidden="true">_</span></h1>
+      <p class="hero-pitch">
+        Backend engineer building API gateways and production infrastructure for
+        fintech &mdash; Apache&nbsp;APISIX, Lua plugins, and the systems that keep
+        banking traffic moving.
+      </p>
+      <div class="hero-actions">
+        <!-- TODO: add your resume PDF to the repo (e.g. /assets/resume.pdf) and update this href -->
+        <a class="btn btn-primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="btn" href="https://github.com/sohan2503001" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2 class="section-title"><span class="mono accent">01.</span> Experience</h2>
+
+    <article class="exp-card">
+      <div class="exp-head">
+        <div>
+          <h3 class="exp-role">Software Engineer</h3>
+          <p class="exp-company">TimbleAI</p>
+        </div>
+        <p class="mono muted exp-date">Jun 2026 — Present</p>
+      </div>
+      <ul class="exp-list">
+        <li>Developing and maintaining backend REST APIs for banking and fintech clients using <strong>Apache APISIX</strong>, serving live production traffic.</li>
+        <li>Implemented custom APISIX plugins in <strong>Lua</strong> for authentication, request validation, response transformation, Redis-based caching, and API orchestration.</li>
+        <li>Integrated backend services with <strong>PostgreSQL</strong>, <strong>Redis</strong>, and upstream microservices while ensuring secure API gateway communication and high availability.</li>
+        <li>Worked with Docker, Linux, NGINX, and Postman for deployment, debugging, API testing, and production issue resolution.</li>
+        <li>Collaborated with QA and cross-functional teams to deliver production-ready APIs, optimize performance, and resolve customer-reported issues.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="featured" class="section">
+    <h2 class="section-title"><span class="mono accent">02.</span> Featured Build</h2>
+
+    <article class="featured-card">
+      <div class="featured-text">
+        <p class="mono muted">// systems programming</p>
+        <h3>Kernel-Level Gang Scheduler for HPC Workloads</h3>
+        <ul class="exp-list">
+          <li>Built a custom Linux Gang Scheduler implementing co-scheduling of process threads across multiple CPU cores.</li>
+          <li>Designed a governor-core architecture synchronized through Inter-Processor Interrupts (IPI).</li>
+          <li>Extended the scheduler to support multiple concurrent gangs using a round-robin scheduling policy.</li>
+        </ul>
+        <p class="tags">
+          <span class="tag">C</span>
+          <span class="tag">Linux Kernel</span>
+          <span class="tag">RISC-V</span>
+          <span class="tag">IPI</span>
         </p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">
-            <span class="ui-icon" aria-hidden="true">#</span>
-            View projects
-          </a>
-          <a class="button ghost" href="mailto:sohanjambhule25@gmail.com">
-            <span class="ui-icon" aria-hidden="true">@</span>
-            Contact me
-          </a>
-        </div>
-        <dl class="hero-stats" aria-label="Portfolio highlights">
-          <div>
-            <dt>05+</dt>
-            <dd>Featured builds</dd>
-          </div>
-          <div>
-            <dt>M.Tech</dt>
-            <dd>IIT Delhi</dd>
-          </div>
-          <div>
-            <dt>Full stack</dt>
-            <dd>Frontend to cloud</dd>
-          </div>
-        </dl>
       </div>
+      <div class="featured-visual mono" aria-hidden="true">
+<pre>core_0 [governor] ── IPI ──▶ core_1 [gang A]
+                    ├── IPI ──▶ core_2 [gang A]
+                    └── IPI ──▶ core_3 [gang B]
 
-      <div class="hero-visual" aria-label="Interactive abstract 3D visual">
-        <canvas id="hero-canvas"></canvas>
-        <div class="visual-caption">
-          <span>Interactive system node</span>
-          <strong>Move your cursor</strong>
-        </div>
+sched_policy: round_robin
+gangs_active: N
+sync: co-scheduled</pre>
       </div>
-    </section>
+    </article>
+  </section>
 
-    <section class="about section-shell" id="about" aria-labelledby="about-title">
-      <div class="section-heading reveal">
-        <p class="eyebrow">About</p>
-        <h2 id="about-title">A practical builder with range across frontend, backend, and infrastructure.</h2>
-      </div>
-      <div class="about-grid">
-        <article class="bio-panel reveal">
-          <img src="./assets/images/profile.png" alt="Sohan Jambhule" class="profile-photo">
-          <div>
-            <p>
-              Hi, I&apos;m Sohan Jambhule, a full stack developer who enjoys building user-friendly and efficient
-              applications. I like working across the product surface: polished interfaces, well-shaped APIs,
-              dependable databases, and deployment workflows that hold up outside the demo.
-            </p>
-            <p>
-              I&apos;m currently pursuing an M.Tech at IIT Delhi and keep sharpening my craft through projects that
-              combine product thinking, system design, and clean implementation.
-            </p>
-          </div>
-        </article>
+  <section id="projects" class="section">
+    <h2 class="section-title"><span class="mono accent">03.</span> Projects</h2>
 
-        <div class="skills-panel reveal">
-          <h3>Core stack</h3>
-          <div class="tag-cloud" aria-label="Skills and technologies">
-            <span>JavaScript</span>
-            <span>TypeScript</span>
-            <span>React</span>
-            <span>Redux</span>
-            <span>Zustand</span>
-            <span>Tailwind CSS</span>
-            <span>Node.js</span>
-            <span>Express</span>
-            <span>MongoDB</span>
-            <span>PostgreSQL</span>
-            <span>MySQL</span>
-            <span>Docker</span>
-            <span>Kubernetes</span>
-            <span>AWS</span>
-            <span>Azure</span>
-            <span>Python</span>
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-body">
+          <h3>Full-Stack Real-Time Chat Application</h3>
+          <p>One-to-one and group chat with media sharing, typing indicators, and delivery status. Jitsi video calling, JWT auth with end-to-end encryption.</p>
+          <p class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">React</span>
+            <span class="tag">Tailwind</span>
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noopener">Code</a>
           </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Projects</p>
-        <h2 id="projects-title">Selected work with product intent and technical depth.</h2>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card reveal">
-          <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noreferrer" aria-label="Open Real-Time Chat project">
-            <img src="./assets/images/chatapp.png" alt="Real-Time Chat application preview" loading="lazy">
-          </a>
-          <div class="project-content">
-            <div>
-              <p class="project-kicker">Web application</p>
-              <h3>Real-Time Chat</h3>
-              <p>A full-stack messaging experience with socket-driven updates, typed APIs, and persistent conversations.</p>
-            </div>
-            <div class="project-tags">
-              <span>React</span><span>Node.js</span><span>Socket.io</span><span>MongoDB</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
+      <article class="project-card">
+        <div class="project-body">
+          <h3>ML-Powered Tweet Engagement Prediction &amp; Generation</h3>
+          <p>End-to-end system predicting tweet engagement and generating tweets from metadata, with an Ollama-based model and prompt templates.</p>
+          <p class="tags">
+            <span class="tag">FastAPI</span>
+            <span class="tag">React</span>
+            <span class="tag">Ollama</span>
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noopener">Code</a>
+            <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noopener">Live</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="project-card reveal">
-          <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noreferrer" aria-label="Open AI-Powered Tweet Engagement live app">
-            <img src="./assets/images/tweet.png" alt="AI tweet engagement project preview" loading="lazy">
-          </a>
-          <div class="project-content">
-            <div>
-              <p class="project-kicker">AI tool</p>
-              <h3>AI-Powered Tweet Engagement</h3>
-              <p>A machine learning backed app for generating and improving social copy with a lightweight Flask service.</p>
-            </div>
-            <div class="project-tags">
-              <span>Python</span><span>Flask</span><span>TensorFlow</span><span>Scikit-learn</span>
-            </div>
-            <div class="project-links">
-              <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noreferrer">Live</a>
-              <a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
+      <article class="project-card">
+        <div class="project-body">
+          <h3>Scalable Event Booking System on Azure</h3>
+          <p>Cloud-native event booking platform on FastAPI microservices, deployed to Azure Kubernetes Service with Docker and auto-scaling.</p>
+          <p class="tags">
+            <span class="tag">FastAPI</span>
+            <span class="tag">AKS</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">Blob Storage</span>
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noopener">Code</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="project-card reveal">
-          <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noreferrer" aria-label="Open Scalable Event Booking System repository">
-            <img src="./assets/images/event.png" alt="Event booking system preview" loading="lazy">
-          </a>
-          <div class="project-content">
-            <div>
-              <p class="project-kicker">Distributed system</p>
-              <h3>Scalable Event Booking System</h3>
-              <p>A booking platform designed around containerized services, reliable deployment, and traffic-ready architecture.</p>
-            </div>
-            <div class="project-tags">
-              <span>React</span><span>Express</span><span>Docker</span><span>Kubernetes</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+    </div>
+  </section>
 
-        <article class="project-card reveal">
-          <a href="https://todo-app-eight-livid-60.vercel.app/" target="_blank" rel="noreferrer" aria-label="Open Todo App live project">
-            <img src="./assets/images/Todo.png" alt="Todo app preview" loading="lazy">
-          </a>
-          <div class="project-content">
-            <div>
-              <p class="project-kicker">Frontend</p>
-              <h3>Todo App</h3>
-              <p>A focused task manager with a responsive interface and simple interaction model for everyday planning.</p>
-            </div>
-            <div class="project-tags">
-              <span>React</span><span>JavaScript</span>
-            </div>
-            <div class="project-links">
-              <a href="https://todo-app-eight-livid-60.vercel.app/" target="_blank" rel="noreferrer">Live</a>
-              <a href="https://github.com/sohan2503001/TodoApp" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+  <section id="skills" class="section">
+    <h2 class="section-title"><span class="mono accent">04.</span> Skills</h2>
 
-        <article class="project-card reveal">
-          <a href="https://currency-converter-lilac-mu.vercel.app/" target="_blank" rel="noreferrer" aria-label="Open Currency Converter live project">
-            <img src="./assets/images/currency.png" alt="Currency converter preview" loading="lazy">
-          </a>
-          <div class="project-content">
-            <div>
-              <p class="project-kicker">Utility</p>
-              <h3>Currency Converter</h3>
-              <p>A quick conversion interface with clean state handling, useful defaults, and a mobile-first layout.</p>
-            </div>
-            <div class="project-tags">
-              <span>React</span><span>JavaScript</span><span>Tailwind</span>
-            </div>
-            <div class="project-links">
-              <a href="https://currency-converter-lilac-mu.vercel.app/" target="_blank" rel="noreferrer">Live</a>
-              <a href="https://github.com/sohan2503001/currencyConverter" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </div>
-        </article>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <p class="mono muted skill-label">Languages</p>
+        <p class="tags">
+          <span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span>
+          <span class="tag">Lua</span><span class="tag">SQL</span><span class="tag">RISC-V</span>
+        </p>
       </div>
-    </section>
-
-    <section class="timeline section-shell" id="experience" aria-labelledby="timeline-title">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Timeline</p>
-        <h2 id="timeline-title">Education and technical focus.</h2>
+      <div class="skill-group">
+        <p class="mono muted skill-label">Backend</p>
+        <p class="tags">
+          <span class="tag">Node.js</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span>
+          <span class="tag">Apache APISIX</span><span class="tag">JWT</span><span class="tag">WebSockets</span>
+        </p>
       </div>
-      <div class="timeline-list">
-        <article class="timeline-item reveal">
-          <span class="timeline-date">2024 - 2026</span>
-          <h3>Indian Institute of Technology Delhi</h3>
-          <p>Master of Technology with continued focus on systems, software engineering, and scalable application design.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <span class="timeline-date">2019 - 2023</span>
-          <h3>College of Engineering Pune</h3>
-          <p>Bachelor of Technology foundation across engineering fundamentals, programming, and problem solving.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <span class="timeline-date">Ongoing</span>
-          <h3>Project-led learning</h3>
-          <p>Building full-stack applications that connect frontend craft, backend performance, DevOps, and system design.</p>
-        </article>
+      <div class="skill-group">
+        <p class="mono muted skill-label">Frontend</p>
+        <p class="tags">
+          <span class="tag">React</span><span class="tag">MERN</span><span class="tag">TypeScript</span>
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind CSS</span>
+        </p>
       </div>
-    </section>
-
-    <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contact-title">Have a role, project, or sharp technical problem? Let&apos;s talk.</h2>
+      <div class="skill-group">
+        <p class="mono muted skill-label">Databases</p>
+        <p class="tags">
+          <span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Firebase</span>
+        </p>
       </div>
-      <div class="contact-grid">
-        <form class="contact-form reveal" action="mailto:sohanjambhule25@gmail.com" method="post" enctype="text/plain">
-          <label>
-            <span>Name</span>
-            <input type="text" name="name" placeholder="Your name" required>
-          </label>
-          <label>
-            <span>Email</span>
-            <input type="email" name="email" placeholder="you@example.com" required>
-          </label>
-          <label class="full">
-            <span>Message</span>
-            <textarea name="message" rows="5" placeholder="Tell me what you want to build" required></textarea>
-          </label>
-          <button class="button primary" type="submit">
-            <span class="ui-icon" aria-hidden="true">@</span>
-            Send message
-          </button>
-        </form>
-
-        <aside class="contact-card reveal">
-          <h3>Direct links</h3>
-          <a href="mailto:sohanjambhule25@gmail.com">
-            <span class="social-mark" aria-hidden="true">@</span>
-            sohanjambhule25@gmail.com
-          </a>
-          <a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noreferrer">
-            <span class="social-mark" aria-hidden="true">in</span>
-            LinkedIn
-          </a>
-          <a href="https://github.com/sohan2503001" target="_blank" rel="noreferrer">
-            <span class="social-mark" aria-hidden="true">GH</span>
-            GitHub
-          </a>
-          <a href="https://x.com/avghuman_being" target="_blank" rel="noreferrer">
-            <span class="social-mark" aria-hidden="true">X</span>
-            X / Twitter
-          </a>
-          <p>Based in New Delhi, India. Open to full-stack, frontend, backend, and cloud-heavy engineering work.</p>
-        </aside>
+      <div class="skill-group">
+        <p class="mono muted skill-label">Cloud &amp; DevOps</p>
+        <p class="tags">
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Linux</span>
+          <span class="tag">NGINX</span><span class="tag">Microsoft Azure</span><span class="tag">Git</span><span class="tag">Postman</span>
+        </p>
       </div>
-    </section>
-  </main>
+      <div class="skill-group">
+        <p class="mono muted skill-label">Other Tools</p>
+        <p class="tags">
+          <span class="tag">JUnit</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span>
+          <span class="tag">Tableau</span><span class="tag">Gephi</span>
+        </p>
+      </div>
+    </div>
+  </section>
 
-  <footer class="site-footer">
-    <p>Designed and built by Sohan Jambhule.</p>
-    <a href="#home">Back to top</a>
-  </footer>
+  <section id="contact" class="section">
+    <h2 class="section-title"><span class="mono accent">05.</span> Contact</h2>
+    <div class="contact-card">
+      <p class="mono muted">// reach me at</p>
+      <ul class="contact-list">
+        <li><a href="mailto:sohanjambhule25@gmail.com">sohanjambhule25@gmail.com</a></li>
+        <li><a href="https://github.com/sohan2503001" target="_blank" rel="noopener">github.com/sohan2503001</a></li>
+        <li><a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noopener">linkedin.com/in/sohan-jambhule</a></li>
+      </ul>
+    </div>
+  </section>
 
-  <script src="./assets/vendor/three.r128.min.js"></script>
-  <script src="./assets/vendor/gsap.3.12.5.min.js"></script>
-  <script src="./assets/vendor/ScrollTrigger.3.12.5.min.js"></script>
-  <script src="./assets/js/script.js"></script>
+</main>
+
+<footer class="footer">
+  <p class="mono muted">© <span id="year"></span> Sohan Jambhule — built with plain HTML/CSS/JS.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="./js/bg3d.js"></script>
+<script src="./js/main.js"></script>
 </body>
 </html>

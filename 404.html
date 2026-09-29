@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Not Found</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="bg-fill" aria-hidden="true"></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<main class="hero" style="min-height: 70vh; display: flex; flex-direction: column; justify-content: center;">
+  <p class="mono muted">$ curl ./this-page</p>
+  <h1 class="hero-name">404<span class="cursor" aria-hidden="true">_</span></h1>
+  <p class="hero-pitch">Nothing resolved at this route.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="./index.html">Back home</a>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="./js/bg3d.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
