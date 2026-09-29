@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sohan Jambhule - Full Stack Developer portfolio. Systems, cloud, and modern web applications.">
+  <title>Sohan Jambhule | Full Stack Developer</title>
+  
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="./assets/images/profile.png" type="image/png">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <!-- Micro-interaction custom cursor (desktop only) -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Background decorative canvas / grid -->
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="navbar">
+    <a class="brand" href="#home" aria-label="Sohan Jambhule Home">
+      <span class="brand-monogram">SJ</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" class="nav-item">About</a>
+      <a href="#projects" class="nav-item">Projects</a>
+      <a href="#experience" class="nav-item">Timeline</a>
+      <a href="#contact" class="nav-item">Contact</a>
+    </nav>
+
+    <div class="header-cta-group">
+      <a class="header-action" href="mailto:sohanjambhule25@gmail.com">Let&apos;s talk</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-indicator" aria-hidden="true"></span>
+          <span>Available for New Roles &amp; Projects</span>
+        </div>
+
+        <h1 id="hero-title" class="reveal">
+          Architecting fast, resilient web applications with <span class="text-gradient">calm precision</span>.
+        </h1>
+
+        <p class="hero-copy reveal">
+          Hi, I&apos;m <strong>Sohan Jambhule</strong>—a Full Stack Developer &amp; M.Tech Scholar at IIT Delhi. 
+          I engineer polished user interfaces, high-concurrency microservices, and reliable cloud deployments.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="button primary" href="#projects">
+            <span>Explore Work</span>
+            <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+
+          <a class="button ghost" href="mailto:sohanjambhule25@gmail.com">
+            <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Get in Touch</span>
+          </a>
+
+          <button class="button icon-only copy-email-btn" data-email="sohanjambhule25@gmail.com" title="Copy email address" aria-label="Copy email address">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
+        </div>
+
+        <dl class="hero-stats reveal" aria-label="Key highlights">
+          <div class="stat-card">
+            <dt>M.Tech</dt>
+            <dd>IIT Delhi</dd>
+          </div>
+          <div class="stat-card">
+            <dt>05+</dt>
+            <dd>Shipped Projects</dd>
+          </div>
+          <div class="stat-card">
+            <dt>Full Stack</dt>
+            <dd>Frontend to Cloud</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- 3D Interactive Focal Visual -->
+      <div class="hero-visual reveal" aria-label="Interactive 3D shape reacting to mouse movement">
+        <div class="canvas-wrapper">
+          <canvas id="hero-canvas"></canvas>
+        </div>
+        <div class="visual-caption">
+          <span class="caption-indicator" aria-hidden="true"></span>
+          <div>
+            <span class="caption-title">Interactive Core Node</span>
+            <span class="caption-sub">Hover / Move cursor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-shell" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Background &amp; Expertise</p>
+        <h2 id="about-title">Engineering depth across user interface, backend systems, and infrastructure.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="bio-panel reveal">
+          <div class="profile-header">
+            <img src="./assets/images/profile.png" alt="Sohan Jambhule" class="profile-photo" width="140" height="140" loading="lazy">
+            <div class="profile-info">
+              <h3>Sohan Jambhule</h3>
+              <p class="profile-role">Full Stack Engineer &bull; New Delhi, India</p>
+              <div class="profile-status">
+                <span class="status-dot"></span>
+                <span>Active Researcher &amp; Builder</span>
+              </div>
+            </div>
+          </div>
+          <div class="bio-text">
+            <p>
+              I specialize in bridging intuitive frontend user experiences with performant, horizontally scalable backend architectures. I care deeply about clean code, developer experience, and building systems that perform flawlessly under load.
+            </p>
+            <p>
+              Currently pursuing my Master of Technology at <strong>IIT Delhi</strong>, having completed my Bachelor of Technology from <strong>COEP (College of Engineering Pune)</strong>. My work focuses on real-time systems, containerized cloud orchestration, and AI-enabled product utilities.
+            </p>
+          </div>
+        </article>
+
+        <div class="skills-panel reveal">
+          <h3>Technical Toolkit</h3>
+          <p class="skills-sub">Technologies and tools I leverage daily to ship high quality products:</p>
+
+          <div class="skills-categories">
+            <div class="skill-group">
+              <span class="skill-category-label">Frontend &amp; UI</span>
+              <div class="tag-cloud">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">JavaScript (ES6+)</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Three.js</span>
+                <span class="tech-tag">GSAP</span>
+                <span class="tech-tag">Zustand</span>
+                <span class="tech-tag">Redux Toolkit</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <span class="skill-category-label">Backend &amp; Database</span>
+              <div class="tag-cloud">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">Python / Flask</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Socket.io</span>
+                <span class="tech-tag">REST APIs</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <span class="skill-category-label">Cloud, DevOps &amp; Tools</span>
+              <div class="tag-cloud">
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Azure</span>
+                <span class="tech-tag">Git &amp; GitHub</span>
+                <span class="tech-tag">CI / CD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Featured Work</p>
+        <h2 id="projects-title">Proven solutions with product craft and technical rigor.</h2>
+      </div>
+
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal">
+          <div class="project-thumbnail-wrapper">
+            <img src="./assets/images/chatapp.png" alt="Real-Time Chat application interface" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noreferrer" class="preview-badge" aria-label="View Real-Time Chat Repository">
+                <span>View Repository</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <span class="project-kicker">Web Application &bull; Full Stack</span>
+              <h3>Real-Time Chat Application</h3>
+              <p>A full-stack reactive communication platform featuring bi-directional WebSockets, instant message persistence, user authentication, and responsive conversation threads.</p>
+            </div>
+            <div class="project-tags" aria-label="Technologies used">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Socket.io</span>
+              <span>MongoDB</span>
+              <span>Express</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noreferrer" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>Source Code</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal">
+          <div class="project-thumbnail-wrapper">
+            <img src="./assets/images/tweet.png" alt="AI Tweet engagement tool preview" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noreferrer" class="preview-badge" aria-label="Open AI Tweet Generator Live Demo">
+                <span>Live Demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <span class="project-kicker">Machine Learning &bull; Automation</span>
+              <h3>AI-Powered Tweet Engagement</h3>
+              <p>Machine learning application designed to generate and score high-engagement social media content with lightweight Flask API orchestration and trained text models.</p>
+            </div>
+            <div class="project-tags" aria-label="Technologies used">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>TensorFlow</span>
+              <span>Scikit-learn</span>
+              <span>REST</span>
+            </div>
+            <div class="project-links">
+              <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noreferrer" class="project-link primary-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noreferrer" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal">
+          <div class="project-thumbnail-wrapper">
+            <img src="./assets/images/event.png" alt="Scalable event booking platform preview" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noreferrer" class="preview-badge" aria-label="View Event Booking Repository">
+                <span>View Repository</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <span class="project-kicker">Distributed Systems &bull; DevOps</span>
+              <h3>Scalable Event Booking Platform</h3>
+              <p>Resilient ticket reservation platform designed with Docker containerization, Kubernetes manifest orchestration, atomic transactions, and traffic load distribution.</p>
+            </div>
+            <div class="project-tags" aria-label="Technologies used">
+              <span>React</span>
+              <span>Express.js</span>
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noreferrer" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal">
+          <div class="project-thumbnail-wrapper">
+            <img src="./assets/images/Todo.png" alt="Todo Productivity web app preview" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://todo-app-eight-livid-60.vercel.app/" target="_blank" rel="noreferrer" class="preview-badge" aria-label="Open Todo App Live Demo">
+                <span>Live Demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <span class="project-kicker">Frontend &bull; Productivity</span>
+              <h3>Minimal Task Management System</h3>
+              <p>A fast, fluid task organizer engineered with React state persistence, clean filtering, keyboard-accessible interactions, and instant localStorage synchronization.</p>
+            </div>
+            <div class="project-tags" aria-label="Technologies used">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>CSS Modules</span>
+              <span>Vercel</span>
+            </div>
+            <div class="project-links">
+              <a href="https://todo-app-eight-livid-60.vercel.app/" target="_blank" rel="noreferrer" class="project-link primary-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/sohan2503001/TodoApp" target="_blank" rel="noreferrer" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card reveal">
+          <div class="project-thumbnail-wrapper">
+            <img src="./assets/images/currency.png" alt="Real-time Currency Converter app preview" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://currency-converter-lilac-mu.vercel.app/" target="_blank" rel="noreferrer" class="preview-badge" aria-label="Open Currency Converter Live Demo">
+                <span>Live Demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <span class="project-kicker">Web Utility &bull; FinTech</span>
+              <h3>Real-Time Currency Converter</h3>
+              <p>Dynamic exchange calculator delivering instant foreign currency conversions via live rate APIs, with offline fallback caching and tailored mobile UX.</p>
+            </div>
+            <div class="project-tags" aria-label="Technologies used">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>Tailwind CSS</span>
+              <span>ExchangeRate API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://currency-converter-lilac-mu.vercel.app/" target="_blank" rel="noreferrer" class="project-link primary-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>Live Demo</span>
+              </a>
+              <a href="https://github.com/sohan2503001/currencyConverter" target="_blank" rel="noreferrer" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience / Timeline Section -->
+    <section class="timeline section-shell" id="experience" aria-labelledby="timeline-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Academic &amp; Experience Journey</p>
+        <h2 id="timeline-title">Rigorous foundations and high-impact milestones.</h2>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-track" aria-hidden="true"></div>
+
+        <div class="timeline-list">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
+                <span class="timeline-date">2024 &mdash; 2026 (Present)</span>
+                <span class="timeline-badge">Master of Technology</span>
+              </div>
+              <h3>Indian Institute of Technology Delhi</h3>
+              <p>Specializing in advanced systems, software architecture, data structures, and scalable distributed computation. Pursuing deep exploration in low-latency systems and cloud platforms.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
+                <span class="timeline-date">2019 &mdash; 2023</span>
+                <span class="timeline-badge">Bachelor of Technology</span>
+              </div>
+              <h3>College of Engineering Pune (COEP)</h3>
+              <p>Rigorous engineering foundation in software fundamentals, object-oriented architecture, algorithmic problem solving, and modern computer systems engineering.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
+                <span class="timeline-date">Continuous</span>
+                <span class="timeline-badge">Full Stack Craft</span>
+              </div>
+              <h3>Open Source &amp; Systems Engineering</h3>
+              <p>Architecting production-ready applications with modern web stacks, containerized workflows (Docker/Kubernetes), real-time pipelines, and microservice APIs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 id="contact-title">Have a project, full-time role, or technical challenge? Let&apos;s talk.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Interactive Contact Form -->
+        <form class="contact-form reveal" id="contact-form" action="mailto:sohanjambhule25@gmail.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="e.g. Alex Morgan" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Your Email</label>
+            <input type="email" id="contact-email" name="email" placeholder="alex@company.com" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Project collaboration / Role inquiry" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Share details about what you'd like to build or discuss..." required></textarea>
+          </div>
+
+          <div class="form-actions full-width">
+            <button class="button primary" type="submit" id="submit-btn">
+              <span>Send Message</span>
+              <svg class="button-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <span class="form-status" id="form-status" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <!-- Direct Connect Information Card -->
+        <aside class="contact-card reveal">
+          <div class="contact-card-header">
+            <h3>Direct Contact</h3>
+            <p>Prefer direct communication? Reach out directly via email or professional networks.</p>
+          </div>
+
+          <div class="direct-link-list">
+            <a href="mailto:sohanjambhule25@gmail.com" class="direct-link-item">
+              <div class="link-icon email-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="link-details">
+                <span class="link-label">Email</span>
+                <span class="link-value">sohanjambhule25@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noreferrer" class="direct-link-item">
+              <div class="link-icon linkedin-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.738-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </div>
+              <div class="link-details">
+                <span class="link-label">LinkedIn</span>
+                <span class="link-value">linkedin.com/in/sohan-jambhule</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/sohan2503001" target="_blank" rel="noreferrer" class="direct-link-item">
+              <div class="link-icon github-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="link-details">
+                <span class="link-label">GitHub</span>
+                <span class="link-value">github.com/sohan2503001</span>
+              </div>
+            </a>
+
+            <a href="https://x.com/avghuman_being" target="_blank" rel="noreferrer" class="direct-link-item">
+              <div class="link-icon x-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </div>
+              <div class="link-details">
+                <span class="link-label">X / Twitter</span>
+                <span class="link-value">@avghuman_being</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="location-banner">
+            <span class="location-dot" aria-hidden="true"></span>
+            <span>Based in New Delhi &bull; Open to Remote &amp; On-Site Worldwide</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <a href="#home" class="footer-brand">Sohan Jambhule</a>
+        <p>&copy; <span id="current-year">2026</span> All rights reserved. Crafted with clean code and Three.js.</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Timeline</a>
+        <a href="#contact">Contact</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification for copy action -->
+  <div class="toast-notification" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <!-- Vendor Scripts (Three.js & GSAP) -->
+  <script src="./assets/vendor/three.r128.min.js"></script>
+  <script src="./assets/vendor/gsap.3.12.5.min.js"></script>
+  <script src="./assets/vendor/ScrollTrigger.3.12.5.min.js"></script>
+  
+  <!-- Main Application Script -->
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
