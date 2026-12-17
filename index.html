@@ -1,231 +1,529 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sohan Jambhule — Backend Engineer</title>
-<meta name="description" content="Sohan Jambhule — backend engineer building API gateways and infrastructure for fintech.">
-<link rel="icon" href="data:,">
+<title>Sohan Jambhule — Backend Developer · API Infrastructure · AI Systems</title>
+<meta name="description" content="Sohan Jambhule is a backend developer building production API gateway infrastructure, agentic LLM workflows, and scalable backend systems with Python, FastAPI, PostgreSQL, Redis and Apache APISIX.">
+<meta name="author" content="Sohan Jambhule">
+<meta name="theme-color" content="#09090b">
+<link rel="canonical" href="https://sohan2503001.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sohan2503001.github.io/">
+<meta property="og:title" content="Sohan Jambhule — Backend Developer">
+<meta property="og:description" content="Backend developer building API infrastructure, agentic AI workflows and production backend systems.">
+<meta property="og:image" content="https://sohan2503001.github.io/assets/images/profile.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sohan Jambhule — Backend Developer">
+<meta name="twitter:description" content="Backend developer building API infrastructure, agentic AI workflows and production backend systems.">
+<meta name="twitter:image" content="https://sohan2503001.github.io/assets/images/profile.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sohan Jambhule",
+  "jobTitle": "Software Engineer",
+  "worksFor": { "@type": "Organization", "name": "TimbleAI" },
+  "alumniOf": ["Indian Institute of Technology Delhi", "College of Engineering Pune"],
+  "url": "https://sohan2503001.github.io/",
+  "sameAs": ["https://github.com/sohan2503001", "https://www.linkedin.com/in/sohan-jambhule-144528198/"]
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%2334d399' text-anchor='middle'%3Esj%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="./css/style.css">
+<script>
+  // Apply saved theme before paint to avoid a flash. Dark is the default.
+  try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+</script>
 </head>
 <body>
 
-<div id="bg-fill" aria-hidden="true"></div>
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="nav">
+<div class="backdrop" aria-hidden="true">
+  <div class="backdrop-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+</div>
+
+<header class="nav" id="nav">
   <div class="nav-inner">
-    <a class="nav-logo" href="#home">sohan<span class="accent">@</span>dev</a>
-    <nav class="nav-links">
-      <a href="#experience">experience</a>
-      <a href="#projects">projects</a>
-      <a href="#skills">skills</a>
-      <a href="#contact">contact</a>
+    <a class="nav-logo" href="#home" aria-label="Sohan Jambhule, back to top">
+      <span class="logo-mark">sj</span><span class="logo-text">sohan jambhule</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
-      <span class="theme-toggle-icon" aria-hidden="true">◐</span>
-    </button>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
+  <!-- ============ HERO ============ -->
   <section id="home" class="hero">
-    <div class="hero-inner">
-      <p class="mono muted">$ whoami</p>
-      <h1 class="hero-name">Sohan Jambhule<span class="cursor" aria-hidden="true">_</span></h1>
-      <p class="hero-pitch">
-        Backend engineer building API gateways and production infrastructure for
-        fintech &mdash; Apache&nbsp;APISIX, Lua plugins, and the systems that keep
-        banking traffic moving.
+    <div class="container">
+      <p class="pill load-in" style="--d:0">
+        <span class="pill-dot" aria-hidden="true"></span>
+        Software Engineer at TimbleAI
       </p>
-      <div class="hero-actions">
-        <!-- TODO: add your resume PDF to the repo (e.g. /assets/resume.pdf) and update this href -->
-        <a class="btn btn-primary" href="./assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a class="btn" href="https://github.com/sohan2503001" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="#contact">Contact</a>
+      <h1 class="hero-name load-in" style="--d:1">Sohan Jambhule</h1>
+      <p class="hero-title load-in" style="--d:2">
+        Backend Developer <span aria-hidden="true">/</span> API Infrastructure <span aria-hidden="true">/</span> AI Systems
+      </p>
+      <p class="hero-intro load-in" style="--d:3">
+        I build the backend layer that production traffic actually runs through &mdash; API gateways,
+        vendor integrations, async pipelines, and agentic LLM workflows for fintech and KYC products.
+      </p>
+      <div class="hero-actions load-in" style="--d:4">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn" href="./assets/resume.pdf" download="Sohan_Jambhule_Resume.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+          Download Resume
+        </a>
+        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+      </div>
+      <ul class="hero-social load-in" style="--d:5">
+        <li><a href="https://github.com/sohan2503001" target="_blank" rel="noopener" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          <span>github.com/sohan2503001</span></a></li>
+        <li><a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span>LinkedIn</span></a></li>
+      </ul>
+
+      <div class="terminal load-in" style="--d:6" aria-hidden="true">
+        <div class="terminal-bar"><span></span><span></span><span></span><em>gateway.log</em></div>
+<pre><span class="t-dim">$</span> curl -X POST https://api.example/kyc/verify
+<span class="t-dim">→</span> apisix  route matched      <span class="t-ok">auth ✓</span>  <span class="t-ok">ip-allowlist ✓</span>
+<span class="t-dim">→</span> plugin  aes-256-gcm        <span class="t-ok">decrypt ✓</span>
+<span class="t-dim">→</span> agent   kyc.orchestrator   <span class="t-acc">delegating → sub-agents</span>
+<span class="t-dim">→</span> celery  billing.log        <span class="t-ok">queued ✓</span>  <span class="t-dim">pii stripped</span>
+<span class="t-ok">200 OK</span></pre>
       </div>
     </div>
   </section>
 
-  <section id="experience" class="section">
-    <h2 class="section-title"><span class="mono accent">01.</span> Experience</h2>
-
-    <article class="exp-card">
-      <div class="exp-head">
-        <div>
-          <h3 class="exp-role">Software Engineer</h3>
-          <p class="exp-company">TimbleAI</p>
-        </div>
-        <p class="mono muted exp-date">Jun 2026 — Present</p>
-      </div>
-      <ul class="exp-list">
-        <li>Developing and maintaining backend REST APIs for banking and fintech clients using <strong>Apache APISIX</strong>, serving live production traffic.</li>
-        <li>Implemented custom APISIX plugins in <strong>Lua</strong> for authentication, request validation, response transformation, Redis-based caching, and API orchestration.</li>
-        <li>Integrated backend services with <strong>PostgreSQL</strong>, <strong>Redis</strong>, and upstream microservices while ensuring secure API gateway communication and high availability.</li>
-        <li>Worked with Docker, Linux, NGINX, and Postman for deployment, debugging, API testing, and production issue resolution.</li>
-        <li>Collaborated with QA and cross-functional teams to deliver production-ready APIs, optimize performance, and resolve customer-reported issues.</li>
-      </ul>
-    </article>
-  </section>
-
-  <section id="featured" class="section">
-    <h2 class="section-title"><span class="mono accent">02.</span> Featured Build</h2>
-
-    <article class="featured-card">
-      <div class="featured-text">
-        <p class="mono muted">// systems programming</p>
-        <h3>Kernel-Level Gang Scheduler for HPC Workloads</h3>
-        <ul class="exp-list">
-          <li>Built a custom Linux Gang Scheduler implementing co-scheduling of process threads across multiple CPU cores.</li>
-          <li>Designed a governor-core architecture synchronized through Inter-Processor Interrupts (IPI).</li>
-          <li>Extended the scheduler to support multiple concurrent gangs using a round-robin scheduling policy.</li>
-        </ul>
-        <p class="tags">
-          <span class="tag">C</span>
-          <span class="tag">Linux Kernel</span>
-          <span class="tag">RISC-V</span>
-          <span class="tag">IPI</span>
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="container about">
+      <header class="section-head reveal">
+        <p class="eyebrow">About</p>
+        <h2>Backend engineering for systems that can&rsquo;t go down.</h2>
+      </header>
+      <div class="about-body reveal">
+        <p>
+          I&rsquo;m a Software Engineer at <strong>TimbleAI</strong>, where I work on production API
+          infrastructure for fintech and KYC/KYB products. Day to day that means an
+          <strong>Apache APISIX</strong> gateway fronting 150+ APIs and 30+ vendor integrations,
+          custom Lua plugins for encryption, IP allowlisting and PAN masking, and Redis/Celery
+          pipelines for billing and transaction logging on PostgreSQL.
+        </p>
+        <p>
+          More recently I&rsquo;ve been building <strong>agentic LLM systems</strong> on the same
+          backend foundations: LangGraph multi-agent orchestration, checkpointed and resumable
+          workflows, pgvector RAG, and human-in-the-loop approvals with proper audit trails.
+          I care about the unglamorous parts &mdash; idempotency, caching, retries, observability &mdash;
+          that make these systems dependable in production.
+        </p>
+        <p>
+          I hold an <strong>M.Tech in Computer Technology from IIT Delhi</strong> and a B.Tech from
+          College of Engineering Pune, and I&rsquo;m most interested in distributed systems, API
+          security, and making AI agents reliable enough to ship.
         </p>
       </div>
-      <div class="featured-visual mono" aria-hidden="true">
-<pre>core_0 [governor] ── IPI ──▶ core_1 [gang A]
-                    ├── IPI ──▶ core_2 [gang A]
-                    └── IPI ──▶ core_3 [gang B]
-
-sched_policy: round_robin
-gangs_active: N
-sync: co-scheduled</pre>
-      </div>
-    </article>
-  </section>
-
-  <section id="projects" class="section">
-    <h2 class="section-title"><span class="mono accent">03.</span> Projects</h2>
-
-    <div class="project-grid">
-
-      <article class="project-card">
-        <div class="project-body">
-          <h3>Full-Stack Real-Time Chat Application</h3>
-          <p>One-to-one and group chat with media sharing, typing indicators, and delivery status. Jitsi video calling, JWT auth with end-to-end encryption.</p>
-          <p class="tags">
-            <span class="tag">Node.js</span>
-            <span class="tag">Firebase</span>
-            <span class="tag">React</span>
-            <span class="tag">Tailwind</span>
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noopener">Code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-body">
-          <h3>ML-Powered Tweet Engagement Prediction &amp; Generation</h3>
-          <p>End-to-end system predicting tweet engagement and generating tweets from metadata, with an Ollama-based model and prompt templates.</p>
-          <p class="tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">React</span>
-            <span class="tag">Ollama</span>
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noopener">Code</a>
-            <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noopener">Live</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-body">
-          <h3>Scalable Event Booking System on Azure</h3>
-          <p>Cloud-native event booking platform on FastAPI microservices, deployed to Azure Kubernetes Service with Docker and auto-scaling.</p>
-          <p class="tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">AKS</span>
-            <span class="tag">Azure SQL</span>
-            <span class="tag">Blob Storage</span>
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noopener">Code</a>
-          </div>
-        </div>
-      </article>
-
+      <dl class="facts reveal">
+        <div><dt>1M+</dt><dd>gateway requests / day</dd></div>
+        <div><dt>150+</dt><dd>APIs on APISIX</dd></div>
+        <div><dt>50+</dt><dd>custom Lua plugins</dd></div>
+        <div><dt>30+</dt><dd>vendor integrations</dd></div>
+      </dl>
     </div>
   </section>
 
+  <!-- ============ SKILLS ============ -->
   <section id="skills" class="section">
-    <h2 class="section-title"><span class="mono accent">04.</span> Skills</h2>
-
-    <div class="skills-grid">
-      <div class="skill-group">
-        <p class="mono muted skill-label">Languages</p>
-        <p class="tags">
-          <span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span>
-          <span class="tag">Lua</span><span class="tag">SQL</span><span class="tag">RISC-V</span>
-        </p>
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>The stack I ship with.</h2>
+      </header>
+      <!-- Chips with data-icon get an icon from cdn.simpleicons.org (added by main.js); others are text-only. -->
+      <div class="skills-grid">
+        <article class="card skill-card reveal">
+          <h3>Programming Languages</h3>
+          <ul class="chips">
+            <li data-icon="python">Python</li><li data-icon="openjdk">Java</li><li data-icon="cplusplus">C++</li>
+            <li data-icon="typescript">TypeScript</li><li data-icon="javascript">JavaScript</li>
+            <li data-icon="lua">Lua</li><li>SQL</li>
+          </ul>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>Backend Development</h3>
+          <ul class="chips">
+            <li data-icon="fastapi">FastAPI</li><li data-icon="django">Django</li><li data-icon="nodedotjs">Node.js</li>
+            <li data-icon="celery">Celery</li><li>REST APIs</li><li>SSE</li><li>WebSockets</li>
+            <li data-icon="jsonwebtokens">JWT</li>
+          </ul>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>API Infrastructure</h3>
+          <ul class="chips">
+            <li>Apache APISIX</li><li>API Gateway</li><li>OpenResty</li><li data-icon="nginx">NGINX</li>
+            <li data-icon="etcd">etcd</li><li>API Security</li><li>AES-256-GCM</li>
+          </ul>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>Databases</h3>
+          <ul class="chips">
+            <li data-icon="postgresql">PostgreSQL</li><li>pgvector</li><li data-icon="redis">Redis</li>
+            <li data-icon="mysql">MySQL</li><li data-icon="firebase">Firebase</li>
+          </ul>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>DevOps &amp; Tools</h3>
+          <ul class="chips">
+            <li data-icon="docker">Docker</li><li data-icon="kubernetes">Kubernetes</li><li data-icon="linux">Linux</li>
+            <li data-icon="git">Git</li><li data-icon="github">GitHub</li><li data-icon="githubactions">GitHub Actions</li>
+            <li>AWS (EC2, S3, SES, CodeDeploy)</li><li>Azure (AKS)</li>
+          </ul>
+        </article>
+        <article class="card skill-card reveal">
+          <h3>AI &amp; Emerging Tech</h3>
+          <ul class="chips">
+            <li data-icon="langchain">LangChain</li><li data-icon="langgraph">LangGraph</li><li>AI Agents</li>
+            <li>LLM Tool Calling</li><li>RAG</li><li data-icon="pydantic">Pydantic</li><li>Langfuse</li>
+            <li>Guardrails</li><li>Human-in-the-Loop</li>
+          </ul>
+        </article>
       </div>
-      <div class="skill-group">
-        <p class="mono muted skill-label">Backend</p>
-        <p class="tags">
-          <span class="tag">Node.js</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span>
-          <span class="tag">Apache APISIX</span><span class="tag">JWT</span><span class="tag">WebSockets</span>
-        </p>
-      </div>
-      <div class="skill-group">
-        <p class="mono muted skill-label">Frontend</p>
-        <p class="tags">
-          <span class="tag">React</span><span class="tag">MERN</span><span class="tag">TypeScript</span>
-          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind CSS</span>
-        </p>
-      </div>
-      <div class="skill-group">
-        <p class="mono muted skill-label">Databases</p>
-        <p class="tags">
-          <span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Firebase</span>
-        </p>
-      </div>
-      <div class="skill-group">
-        <p class="mono muted skill-label">Cloud &amp; DevOps</p>
-        <p class="tags">
-          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Linux</span>
-          <span class="tag">NGINX</span><span class="tag">Microsoft Azure</span><span class="tag">Git</span><span class="tag">Postman</span>
-        </p>
-      </div>
-      <div class="skill-group">
-        <p class="mono muted skill-label">Other Tools</p>
-        <p class="tags">
-          <span class="tag">JUnit</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span>
-          <span class="tag">Tableau</span><span class="tag">Gephi</span>
-        </p>
+      <div class="concepts reveal">
+        <span class="concepts-label">Concepts</span>
+        <ul>
+          <li>System Design</li><li>Microservices</li><li>API Security</li><li>Authentication</li>
+          <li>Caching</li><li>Async Processing</li><li>Idempotency</li><li>Observability</li>
+        </ul>
       </div>
     </div>
   </section>
 
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I&rsquo;ve been building.</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jun 2026 — Present</span>
+          </div>
+          <article class="card exp-card">
+            <header class="exp-head">
+              <div>
+                <h3>Software Engineer</h3>
+                <p class="exp-company">TimbleAI</p>
+              </div>
+              <span class="badge">Current</span>
+            </header>
+
+            <div class="exp-block">
+              <h4>Agentic KYC/KYB Verification System</h4>
+              <ul>
+                <li>Built a multi-agent orchestration system with LangChain and LangGraph &mdash; a main agent delegating to specialized sub-agents, with state management, conditional routing, and workflow-scoped tool calling for KYC and KYB verification serving financial institutions.</li>
+                <li>Implemented agent evaluation and observability with Langfuse (traces, latency, token usage, agent performance) and applied guardrails to control agent behavior across production workflows.</li>
+              </ul>
+            </div>
+
+            <div class="exp-block">
+              <h4>AI Marketing &amp; Sales Automation Platform <span class="muted">(multi-tenant SaaS)</span></h4>
+              <ul>
+                <li>Architected a multi-tenant platform of specialist LLM agents for research, content generation, review, SEO/GEO optimization and lead management, with human-in-the-loop approval before any external action.</li>
+                <li>Built a durable workflow orchestration engine using LangGraph, AsyncPostgresSaver, Celery and Redis &mdash; checkpointed, resumable execution with retries, failure recovery and real-time SSE streaming.</li>
+                <li>Implemented pgvector RAG and Pydantic-validated agent outputs; secured approvals with SHA-256 payload binding, idempotent two-person authorization, signed expiring JWT links, audit trails and PostgreSQL Row-Level Security; built a React 19 + TypeScript dashboard with RBAC.</li>
+              </ul>
+            </div>
+
+            <div class="exp-block">
+              <h4>AI-Assisted API Automation Engine &amp; API Gateway Platform</h4>
+              <ul>
+                <li>Designed a planner &rarr; specification &rarr; assembly agent pipeline that generates deployable APISIX routes and Lua plugins, with queue locking and admin-approved pre-UAT &rarr; UAT &rarr; production promotion.</li>
+                <li>Built and maintained production API gateway infrastructure on Apache APISIX handling 1M+ requests daily across 150+ APIs, 50+ custom Lua plugins and 30+ vendor integrations for fintech and KYC applications.</li>
+                <li>Engineered AES-256-GCM encryption with per-request random IVs, consumer-level IP whitelisting and PAN masking; built Redis-backed billing and transaction-logging pipelines (Celery, PostgreSQL) with PII stripping, deployed on 3 load-balanced AWS EC2 servers via CodeDeploy with automated rollback.</li>
+              </ul>
+            </div>
+
+            <ul class="chips chips-sm" aria-label="Technologies used">
+              <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>Langfuse</li><li>Apache APISIX</li>
+              <li>Lua</li><li>PostgreSQL</li><li>pgvector</li><li>Redis</li><li>Celery</li><li>AWS</li><li>React</li>
+            </ul>
+          </article>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jul 2024 — May 2026</span>
+          </div>
+          <article class="card exp-card exp-edu">
+            <header class="exp-head">
+              <div>
+                <h3>M.Tech, Computer Technology</h3>
+                <p class="exp-company">Indian Institute of Technology Delhi</p>
+              </div>
+              <span class="badge badge-muted">Education</span>
+            </header>
+          </article>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-date">Jul 2019 — May 2023</span>
+          </div>
+          <article class="card exp-card exp-edu">
+            <header class="exp-head">
+              <div>
+                <h3>B.Tech, Electrical Engineering</h3>
+                <p class="exp-company">College of Engineering Pune</p>
+              </div>
+              <span class="badge badge-muted">Education</span>
+            </header>
+          </article>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work.</h2>
+        <p class="section-sub">Production systems from my role at TimbleAI (internal, no public code), followed by personal and academic projects.</p>
+      </header>
+
+      <h3 class="group-label reveal">Production · TimbleAI</h3>
+      <div class="project-grid">
+        <article class="card project-card reveal">
+          <div class="project-top">
+            <span class="project-kind">API Infrastructure</span>
+            <span class="project-private" title="Internal company project">Internal</span>
+          </div>
+          <h3>API Gateway Platform on Apache APISIX</h3>
+          <p>Production gateway for fintech and KYC applications: 1M+ requests/day across 150+ APIs, 50+ custom Lua plugins and 30+ vendor integrations.</p>
+          <ul class="features">
+            <li>AES-256-GCM with per-request random IVs, IP whitelisting, PAN masking</li>
+            <li>Redis + Celery billing and transaction logging with PII stripping</li>
+            <li>3 load-balanced EC2 servers, CodeDeploy with automated rollback</li>
+          </ul>
+          <ul class="chips chips-sm"><li>APISIX</li><li>Lua</li><li>Redis</li><li>Celery</li><li>PostgreSQL</li><li>AWS</li></ul>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top">
+            <span class="project-kind">AI Agents</span>
+            <span class="project-private" title="Internal company project">Internal</span>
+          </div>
+          <h3>Agentic KYC/KYB Verification</h3>
+          <p>Multi-agent LangGraph system where a main agent delegates verification work to specialized sub-agents for financial institutions.</p>
+          <ul class="features">
+            <li>State management, conditional routing, workflow-scoped tool calling</li>
+            <li>Langfuse tracing: latency, token usage, agent performance</li>
+            <li>Guardrails to control agent behavior in production</li>
+          </ul>
+          <ul class="chips chips-sm"><li>LangGraph</li><li>LangChain</li><li>Langfuse</li><li>Python</li></ul>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top">
+            <span class="project-kind">AI Agents · SaaS</span>
+            <span class="project-private" title="Internal company project">Internal</span>
+          </div>
+          <h3>AI Marketing &amp; Sales Automation Platform</h3>
+          <p>Multi-tenant platform of specialist LLM agents with a durable, resumable workflow engine and human-in-the-loop approvals.</p>
+          <ul class="features">
+            <li>Checkpointed execution with AsyncPostgresSaver, Celery, Redis, SSE</li>
+            <li>pgvector RAG and Pydantic-validated outputs</li>
+            <li>SHA-256 payload binding, two-person auth, Row-Level Security</li>
+          </ul>
+          <ul class="chips chips-sm"><li>LangGraph</li><li>PostgreSQL</li><li>pgvector</li><li>Celery</li><li>React 19</li></ul>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top">
+            <span class="project-kind">AI · Automation</span>
+            <span class="project-private" title="Internal company project">Internal</span>
+          </div>
+          <h3>AI-Assisted API Automation Engine</h3>
+          <p>Planner &rarr; specification &rarr; assembly agent pipeline that generates deployable APISIX routes and Lua plugins.</p>
+          <ul class="features">
+            <li>Queue locking for safe concurrent generation</li>
+            <li>Admin-approved pre-UAT &rarr; UAT &rarr; production promotion</li>
+          </ul>
+          <ul class="chips chips-sm"><li>LLM Agents</li><li>APISIX</li><li>Lua</li><li>Python</li></ul>
+        </article>
+      </div>
+
+      <h3 class="group-label reveal">Personal &amp; Academic</h3>
+      <div class="project-grid">
+        <article class="card project-card reveal">
+          <div class="project-top"><span class="project-kind">Microservices · Cloud</span><span class="project-date">Apr 2025</span></div>
+          <h3>Scalable Event Booking System on Azure</h3>
+          <p>Cloud-native booking platform built from FastAPI microservices and a React frontend, deployed on Azure Kubernetes Service.</p>
+          <ul class="features">
+            <li>Docker images in Azure Container Registry, auto-scaling on AKS</li>
+            <li>Azure SQL for transactions, Blob Storage for media</li>
+            <li>SendGrid email notifications</li>
+          </ul>
+          <ul class="chips chips-sm"><li>FastAPI</li><li>React</li><li>Kubernetes</li><li>Docker</li><li>Azure SQL</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top"><span class="project-kind">Real-time · Full-stack</span><span class="project-date">Jul 2025</span></div>
+          <h3>Real-Time Chat Application</h3>
+          <p>One-to-one and group messaging with media sharing, typing indicators and delivery status.</p>
+          <ul class="features">
+            <li>Jitsi API integration for video calling</li>
+            <li>JWT authentication with end-to-end encryption</li>
+          </ul>
+          <ul class="chips chips-sm"><li>Node.js</li><li>Firebase</li><li>React</li><li>Tailwind CSS</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://chatapp-theta-black.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top"><span class="project-kind">Systems · Kernel</span><span class="project-date">Apr 2025</span></div>
+          <h3>Kernel-Level Gang Scheduler for HPC</h3>
+          <p>Custom Linux gang scheduler that co-schedules a process&rsquo;s threads across CPU cores.</p>
+          <ul class="features">
+            <li>Governor-core architecture synchronized via Inter-Processor Interrupts</li>
+            <li>Multiple concurrent gangs with a round-robin policy</li>
+          </ul>
+          <ul class="chips chips-sm"><li>C</li><li>Linux Kernel</li><li>RISC-V</li><li>IPI</li></ul>
+          <div class="project-links">
+            <!-- PLACEHOLDER: no public repository found for this project. Add the link here if one exists. -->
+            <span class="placeholder">Repository link: TBD</span>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="project-top"><span class="project-kind">ML · LLM</span></div>
+          <h3>Tweet Engagement Prediction &amp; Generation</h3>
+          <p>End-to-end system that predicts tweet engagement and generates tweets from metadata, using an Ollama-based model and prompt templates.</p>
+          <ul class="chips chips-sm"><li>FastAPI</li><li>React</li><li>Ollama</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://auto-tweet-generator.netlify.app/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GITHUB ============ -->
+  <section id="github" class="section">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">GitHub</p>
+        <h2>Open-source activity.</h2>
+      </header>
+
+      <div class="gh-layout">
+        <article class="card gh-profile reveal">
+          <div class="gh-user">
+            <img id="gh-avatar" src="./assets/images/profile.jpg" alt="" width="56" height="56" loading="lazy">
+            <div>
+              <h3>sohan2503001</h3>
+              <a href="https://github.com/sohan2503001" target="_blank" rel="noopener" class="link">View profile <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <dl class="gh-stats">
+            <div><dt id="gh-repos">—</dt><dd>public repos</dd></div>
+            <div><dt id="gh-followers">—</dt><dd>followers</dd></div>
+          </dl>
+          <div class="gh-langs">
+            <p class="mini-label">Languages <span class="muted">(by repository)</span></p>
+            <div class="lang-bar" id="gh-lang-bar"></div>
+            <ul class="lang-legend" id="gh-lang-legend"></ul>
+          </div>
+        </article>
+
+        <article class="card gh-activity reveal">
+          <p class="mini-label">Contribution activity</p>
+          <div class="gh-chart">
+            <img src="https://ghchart.rshah.org/34d399/sohan2503001" alt="GitHub contribution graph for sohan2503001 over the past year" loading="lazy"
+                 onerror="this.parentNode.innerHTML='&lt;a class=&quot;link&quot; href=&quot;https://github.com/sohan2503001&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;See contributions on GitHub ↗&lt;/a&gt;'">
+          </div>
+          <p class="mini-label">Recently updated repositories</p>
+          <ul class="repo-list" id="gh-repo-list">
+            <!-- Static fallback; replaced by live data from the GitHub API when available. -->
+            <li><a href="https://github.com/sohan2503001/chatapp" target="_blank" rel="noopener"><strong>chatapp</strong><span>TypeScript</span></a></li>
+            <li><a href="https://github.com/sohan2503001/event-booking" target="_blank" rel="noopener"><strong>event-booking</strong><span>JavaScript</span></a></li>
+            <li><a href="https://github.com/sohan2503001/tweet-generate" target="_blank" rel="noopener"><strong>tweet-generate</strong><span>CSS</span></a></li>
+            <li><a href="https://github.com/sohan2503001/token_trading_table" target="_blank" rel="noopener"><strong>token_trading_table</strong><span>TypeScript</span></a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
   <section id="contact" class="section">
-    <h2 class="section-title"><span class="mono accent">05.</span> Contact</h2>
-    <div class="contact-card">
-      <p class="mono muted">// reach me at</p>
-      <ul class="contact-list">
-        <li><a href="mailto:sohanjambhule25@gmail.com">sohanjambhule25@gmail.com</a></li>
-        <li><a href="https://github.com/sohan2503001" target="_blank" rel="noopener">github.com/sohan2503001</a></li>
-        <li><a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noopener">linkedin.com/in/sohan-jambhule</a></li>
-      </ul>
+    <div class="container">
+      <div class="card contact-card reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Building something that has to work in production?</h2>
+        <p class="section-sub">I&rsquo;m open to backend, API infrastructure and AI-systems roles and conversations. Email is the fastest way to reach me.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:sohanjambhule25@gmail.com">sohanjambhule25@gmail.com</a>
+          <a class="btn" href="./assets/resume.pdf" download="Sohan_Jambhule_Resume.pdf">Download Resume</a>
+        </div>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/sohan-jambhule-144528198/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/sohan2503001" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://leetcode.com/joeeoj973" target="_blank" rel="noopener">LeetCode <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <p class="mono muted">© <span id="year"></span> Sohan Jambhule — built with plain HTML/CSS/JS.</p>
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Sohan Jambhule</p>
+    <p class="muted">Plain HTML, CSS &amp; JS · hosted on GitHub Pages</p>
+  </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="./js/bg3d.js"></script>
 <script src="./js/main.js"></script>
 </body>
 </html>
